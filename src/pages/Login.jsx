@@ -85,8 +85,8 @@ export default function Login() {
               </div>
             )}
 
-            <button type="submit" className="btn-primary" style={{ width: '100%', padding: 14, marginTop: 4 }} disabled={loading}>
-              {loading ? <><span className="spinner"></span>Authenticating…</> : 'Login'}
+            <button type="submit" className="btn-primary" style={{ width: '100%', padding: 14, marginTop: 4, fontWeight: 400 }} disabled={loading}>
+              {loading ? <><span className="spinner"></span>Authenticating...</> : 'Login'}
             </button>
           </form>
 
@@ -106,7 +106,7 @@ export default function Login() {
           fontSize: '0.75rem',
           color: 'var(--bloo-muted)',
         }}>
-          <strong style={{ color: 'var(--bloo-signal)', display: 'block', marginBottom: 6 }}>Demo Credentials</strong>
+          <strong style={{ color: 'var(--bloo-signal)', display: 'block', marginBottom: 6, fontWeight: 400 }}>Demo Credentials</strong>
           Partner: partner@bloo.io / partner123<br />
           Admin: admin@bloo.io / admin123
         </div>

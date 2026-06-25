@@ -55,7 +55,7 @@ export default function Admin() {
                 borderRadius: 'var(--radius-sm)',
                 padding: '7px 16px',
                 fontSize: '0.78rem',
-                fontWeight: 700,
+                fontWeight: 400,
                 textTransform: 'capitalize',
                 cursor: 'pointer',
               }}
@@ -65,7 +65,7 @@ export default function Admin() {
           ))}
         </div>
         <button className="btn-secondary" onClick={downloadCSV} style={{ fontSize: '0.8rem' }}>
-          ↓ Export CSV
+          Export CSV
         </button>
       </div>
 
@@ -92,7 +92,7 @@ export default function Admin() {
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 8 }}>
                 <div>
                   <div style={{ fontFamily: 'var(--bloo-font-mono)', fontSize: '0.75rem', color: 'var(--bloo-signal)', marginBottom: 3 }}>{sub.drNumber}</div>
-                  <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>{sub.companyName}</div>
+                  <div style={{ fontWeight: 400, fontSize: '0.9rem' }}>{sub.companyName}</div>
                 </div>
                 <span className={`badge badge-${sub.status}`}>{sub.status}</span>
               </div>
@@ -111,14 +111,14 @@ export default function Admin() {
                     disabled={loading === sub.drNumber + '_approve'}
                     style={{ flex: 1 }}
                   >
-                    {loading === sub.drNumber + '_approve' ? <><span className="spinner" style={{ borderTopColor: '#fff' }}></span>Approving…</> : '✓ Approve'}
+                    {loading === sub.drNumber + '_approve' ? <><span className="spinner" style={{ borderTopColor: '#fff' }}></span>Approving...</> : 'Approve'}
                   </button>
                   <button
                     className="btn-danger"
                     onClick={e => { e.stopPropagation(); handleReject(sub) }}
                     style={{ flex: 1 }}
                   >
-                    ✗ Reject
+                    Reject
                   </button>
                 </div>
               )}
@@ -131,7 +131,7 @@ export default function Admin() {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 20 }}>
               <div>
                 <div className="eyebrow" style={{ marginBottom: 4 }}>{selected.formType}</div>
-                <div style={{ fontFamily: 'var(--bloo-font-mono)', color: 'var(--bloo-signal)', fontWeight: 700 }}>{selected.drNumber}</div>
+                <div style={{ fontFamily: 'var(--bloo-font-mono)', color: 'var(--bloo-signal)', fontWeight: 400 }}>{selected.drNumber}</div>
               </div>
               <button onClick={() => setSelected(null)} style={{ background: 'none', color: 'var(--bloo-muted)', fontSize: '1.2rem', padding: 4, cursor: 'pointer', border: 'none' }}>×</button>
             </div>

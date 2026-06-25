@@ -72,8 +72,8 @@ export default function RegistrationForm({ formType, title, showDeployment = fal
             border: '2px solid var(--bloo-signal)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: '2rem', margin: '0 auto 24px',
-          }}>✓</div>
-          <h2 style={{ fontSize: '1.4rem', fontWeight: 900, marginBottom: 10 }}>Registration Submitted!</h2>
+          }}>OK</div>
+          <h2 style={{ fontSize: '1.4rem', fontWeight: 400, marginBottom: 10 }}>Registration Submitted</h2>
           <p style={{ color: 'var(--bloo-muted)', marginBottom: 24 }}>
             Your {formType} has been submitted for review. You will receive a confirmation once it is approved.
           </p>
@@ -81,7 +81,7 @@ export default function RegistrationForm({ formType, title, showDeployment = fal
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
               <div>
                 <div style={{ fontSize: '0.7rem', color: 'var(--bloo-muted)', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 4 }}>DR Number</div>
-                <div style={{ fontFamily: 'var(--bloo-font-mono)', color: 'var(--bloo-signal)', fontWeight: 700 }}>{submitted.drNumber}</div>
+                <div style={{ fontFamily: 'var(--bloo-font-mono)', color: 'var(--bloo-signal)', fontWeight: 400 }}>{submitted.drNumber}</div>
               </div>
               <div>
                 <div style={{ fontSize: '0.7rem', color: 'var(--bloo-muted)', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 4 }}>Status</div>
@@ -121,7 +121,7 @@ export default function RegistrationForm({ formType, title, showDeployment = fal
                 {['On-Prem', 'SaaS'].map(opt => (
                   <label key={opt} style={{ display: 'flex', alignItems: 'center', gap: 10, cursor: 'pointer', padding: '10px 20px', borderRadius: 'var(--radius-sm)', border: `1px solid ${form.deployment === opt ? 'var(--bloo-signal)' : 'var(--bloo-border)'}`, background: form.deployment === opt ? 'rgba(111,227,200,0.08)' : 'transparent', flex: 1, justifyContent: 'center' }}>
                     <input type="radio" name="deployment" value={opt} checked={form.deployment === opt} onChange={set('deployment')} style={{ width: 'auto', accentColor: 'var(--bloo-signal)' }} />
-                    <span style={{ fontWeight: 700, fontSize: '0.85rem', color: form.deployment === opt ? 'var(--bloo-signal)' : 'var(--bloo-paper)' }}>{opt}</span>
+                    <span style={{ fontWeight: 400, fontSize: '0.85rem', color: form.deployment === opt ? 'var(--bloo-signal)' : 'var(--bloo-paper)' }}>{opt}</span>
                   </label>
                 ))}
               </div>
@@ -182,7 +182,7 @@ export default function RegistrationForm({ formType, title, showDeployment = fal
                 <input type="text" value={form.products} onChange={set('products')} placeholder="e.g. Bloo CRM, Bloo Analytics" required />
               </Field>
               <Field label="Description *">
-                <textarea value={form.description} onChange={set('description')} placeholder="Brief description of the opportunity…" required />
+                <textarea value={form.description} onChange={set('description')} placeholder="Brief description of the opportunity..." required />
               </Field>
               <Field label="Competitions">
                 <input type="text" value={form.competitions} onChange={set('competitions')} placeholder="e.g. Salesforce, HubSpot" />
@@ -218,7 +218,7 @@ export default function RegistrationForm({ formType, title, showDeployment = fal
 
           <div style={{ display: 'flex', gap: 12 }}>
             <button type="submit" className="btn-primary" style={{ flex: 1, padding: 14 }} disabled={loading}>
-              {loading ? <><span className="spinner"></span>Submitting…</> : 'Submit'}
+              {loading ? <><span className="spinner"></span>Submitting...</> : 'Submit'}
             </button>
             <button type="button" className="btn-secondary" onClick={() => navigate('/dashboard')} style={{ padding: '14px 24px' }}>
               Cancel

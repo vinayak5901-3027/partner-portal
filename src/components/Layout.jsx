@@ -1,10 +1,9 @@
-import { useNavigate, useLocation } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 
 export default function Layout({ children, title }) {
   const { partner, logout } = useAuth()
   const navigate = useNavigate()
-  const location = useLocation()
 
   function handleLogout() {
     logout()
@@ -40,15 +39,15 @@ export default function Layout({ children, title }) {
         {partner && (
           <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
             <div style={{ textAlign: 'right' }}>
-              <div style={{ fontSize: '0.8rem', fontWeight: 700 }}>{partner.name || partner.email}</div>
-              {partner.company && <div style={{ fontSize: '0.7rem', color: 'var(--bloo-muted)' }}>{partner.company}</div>}
+              <div style={{ fontSize: '0.8rem', fontWeight: 400 }}>{partner.name || partner.email}</div>
+              {partner.company && <div style={{ fontSize: '0.7rem', color: 'var(--bloo-muted)', fontWeight: 300 }}>{partner.company}</div>}
             </div>
             <div style={{
               width: 36, height: 36, borderRadius: '50%',
               background: 'var(--bloo-chakra)',
               border: '2px solid var(--bloo-signal)',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
-              fontWeight: 700, fontSize: '0.85rem', color: 'var(--bloo-signal)',
+              fontWeight: 400, fontSize: '0.85rem', color: 'var(--bloo-signal)',
             }}>
               {(partner.name || partner.email || 'P')[0].toUpperCase()}
             </div>
@@ -63,7 +62,7 @@ export default function Layout({ children, title }) {
         {title && (
           <div style={{ marginBottom: 28 }}>
             <div className="eyebrow" style={{ marginBottom: 6 }}>Bloo Partner Portal</div>
-            <h1 style={{ fontSize: '1.6rem', fontWeight: 900, color: 'var(--bloo-paper)' }}>{title}</h1>
+            <h1 style={{ fontSize: '1.6rem', fontWeight: 400, color: 'var(--bloo-paper)' }}>{title}</h1>
           </div>
         )}
         {children}
