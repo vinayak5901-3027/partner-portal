@@ -42,7 +42,7 @@ export default function Login() {
     }}>
       <div style={{ width: '100%', maxWidth: 400 }}>
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
-          <img src="/new-path/bloo-white-logo.png" alt="Bloo" style={{ height: 48, marginBottom: 16 }} />
+          <img src="/bloo-white-logo.png" alt="Bloo" style={{ height: 48, marginBottom: 16 }} />
           <p className="eyebrow">Partner Log-IN</p>
         </div>
 

@@ -49,7 +49,7 @@ export default function Dashboard() {
           <div style={{ fontWeight: 400, fontSize: '1.2rem' }}>{partner?.name}</div>
           <div style={{ fontSize: '0.82rem', color: 'var(--bloo-muted)', fontWeight: 300 }}>{partner?.company} · {partner?.email}</div>
         </div>
-        <img src="/new-path/bloo-white-logo.png" alt="" style={{ height: 28, marginLeft: 'auto', opacity: 0.5 }} />
+        <img src="/bloo-white-logo.png" alt="" style={{ height: 28, marginLeft: 'auto', opacity: 0.5 }} />
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 28, alignItems: 'start' }}>

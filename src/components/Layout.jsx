@@ -25,7 +25,7 @@ export default function Layout({ children, title }) {
         zIndex: 100,
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 16, cursor: 'pointer' }} onClick={() => navigate('/dashboard')}>
-          <img src="/new-path/bloo-white-logo.png" alt="Bloo" style={{ height: 32 }} />
+          <img src="/bloo-white-logo.png" alt="Bloo" style={{ height: 32 }} />
           <span style={{
             fontFamily: 'var(--bloo-font-mono)',
             fontSize: '0.65rem',
